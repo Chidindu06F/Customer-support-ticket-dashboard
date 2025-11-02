@@ -1,0 +1,429 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo app UI</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/phosphor-icons@1.4.2/src/css/icons.min.css"
+  />
+</head>
+
+<body>
+  <section class="support-dashboard">
+    <div class="side-nav-container">
+      <div class="top-side-nav-container">
+        <div class="logo-container">
+          <img src="./Image/Logo.svg" alt="logo" />
+        </div>
+        <div class="menu-list-container">
+          <div class="menu-container-selected">
+            <i class="fa-solid fa-table-columns"></i>
+            <p>Dashboard</p>
+          </div>
+
+          <div class="menu-container">
+            <i class="fa-solid fa-headset"></i>
+            <p>Agents</p>
+          </div>
+
+          <div class="menu-container">
+            <i class="fa-solid fa-hourglass"></i>
+            <p>Activities</p>
+          </div>
+
+          <div class="menu-container">
+            <i class="fa-regular fa-bookmark"></i>
+            <p>Saved replies</p>
+          </div>
+
+          <div class="menu-container">
+            <i class="fa-solid fa-list-ul"></i>
+            <p>Workflow</p>
+          </div>
+        </div>
+      </div>
+      <div class="buttom-side-nav-container">
+        <div class="upgrade-pro-container">
+          <div class="upgrade-image-container">
+            <img src="./Image/Diamond.png" alt="upgrade" />
+          </div>
+          <div class="upgrade-text-container">
+            <p>Get all the features on <span>HexSupport pro</span></p>
+          </div>
+          <div class="upgrade-button-container">
+            <button>Upgrade</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="body-container">
+      <div class="text-and-button-container">
+        <div class="text-container">
+          <h1>Hello Dindu,</h1>
+          <p>Manage and track customer inquiries</p>
+        </div>
+
+        <div class="new-ticket-button-container">
+          <button><i class="fa-solid fa-plus"></i>New ticket</button>
+        </div>
+      </div>
+
+      <div class="analytics-card-container">
+        <div class="card-container">
+          <div class="open-icon-container">
+            <i class="fa-solid fa-circle-info"></i>
+          </div>
+          <div class="card-text-container">
+            <h1>5</h1>
+            <p>Open</p>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="progress-icon-container">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <div class="card-text-container">
+            <h1>2</h1>
+            <p>In progress</p>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="resolve-icon-container">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <div class="card-text-container">
+            <h1>1</h1>
+            <p>Resolved</p>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="closed-icon-container">
+            <i class="fa-solid fa-circle-xmark"></i>
+          </div>
+          <div class="card-text-container">
+            <h1>2</h1>
+            <p>Closed</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-container">
+        <div class="filter-item-container">
+          <label for="status">Status</label>
+          <div class="input-text-container">
+            <input
+              type="text"
+              name="status"
+              id="status"
+              placeholder="Please select"
+            />
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+
+        <div class="filter-item-container">
+          <label for="status">Priority</label>
+          <div class="input-text-container">
+            <input
+              type="text"
+              name="status"
+              id="status"
+              placeholder="Please select"
+            />
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+
+        <div class="filter-item-container">
+          <label for="status">Product</label>
+          <div class="input-text-container">
+            <input
+              type="text"
+              name="status"
+              id="status"
+              placeholder="Please select"
+            />
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+
+        <div class="filter-item-container">
+          <label for="status">Assignee</label>
+          <div class="input-text-container">
+            <input
+              type="text"
+              name="status"
+              id="status"
+              placeholder="Please select"
+            />
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+
+        <div class="filter-item-container">
+          <label for="status">Creation date</label>
+          <div class="input-text-container">
+            <input
+              type="text"
+              name="status"
+              id="status"
+              placeholder="Please select"
+            />
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="task-container">
+        <div class="task-and-priority-container">
+          <!-- <div class="color-indicator-container-urgent"></div> -->
+
+          <div class="task-and-avatar-container">
+            <div class="avatar-container"><p>SJ</p></div>
+
+            <div class="main-task-container">
+              <div class="title-text-and-message-container">
+                <div class="title-text-container">
+                  <p>Unable to access dashboard after recent update</p>
+                  <div class="name-and-time-container">
+                    <div class="icon-and-name-container">
+                      <i class="fa-regular fa-user"></i>
+                      <p>Sarah Johnson</p>
+                    </div>
+
+                    <div class="icon-and-time-container">
+                      <i class="fa-regular fa-clock"></i>
+                      <p>5mins ago</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="message-icon-and-number-container">
+                  <i class="fa-regular fa-message"></i>
+                  <p>3</p>
+                </div>
+              </div>
+
+              <div class="comment-container">
+                <p>
+                  I've been trying to log into my dashboard since the update
+                  this morning, but I keep getting a 500 error. This is
+                  affecting my team's workflow significantly.
+                </p>
+              </div>
+
+              <div class="tags-conatiner">
+                <div class="urgent-container"><p>Urgent</p></div>
+                <div class="open-container"><p>Open</p></div>
+                <div class="issuetag-container"><p>Dashboard</p></div>
+                <div class="issuetag-container"><p>Log in</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-and-priority-container">
+          <!-- <div class="color-inticator-container"></div> -->
+
+          <div class="task-and-avatar-container">
+            <div class="avatar-container"><p>LT</p></div>
+
+            <div class="main-task-container">
+              <div class="title-text-and-message-container">
+                <div class="title-text-container">
+                  <p>Password reset email not received</p>
+                  <div class="name-and-time-container">
+                    <div class="icon-and-name-container">
+                      <i class="fa-regular fa-user"></i>
+                      <p>Lisa Thompson</p>
+                    </div>
+
+                    <div class="icon-and-time-container">
+                      <i class="fa-regular fa-clock"></i>
+                      <p>Yesterday</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="message-icon-and-number-container">
+                  <i class="fa-regular fa-message"></i>
+                  <p>2</p>
+                </div>
+              </div>
+
+              <div class="comment-container">
+                <p>
+                  Requested a password reset but haven't received the email.
+                  Checked spam folder as well.
+                </p>
+              </div>
+
+              <div class="tags-conatiner">
+                <div class="medium-container"><p>Medium</p></div>
+                <div class="resolved-container"><p>Resolved</p></div>
+                <div class="issuetag-container"><p>Authentication</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-and-priority-container">
+          <!-- <div class="color-inticator-container"></div> -->
+
+          <div class="task-and-avatar-container">
+            <div class="avatar-container"><p>MC</p></div>
+
+            <div class="main-task-container">
+              <div class="title-text-and-message-container">
+                <div class="title-text-container">
+                  <p>Billing discrepancy on latest invoice</p>
+                  <div class="name-and-time-container">
+                    <div class="icon-and-name-container">
+                      <i class="fa-regular fa-user"></i>
+                      <p>Michael Chen</p>
+                    </div>
+
+                    <div class="icon-and-time-container">
+                      <i class="fa-regular fa-clock"></i>
+                      <p>1hr ago</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="message-icon-and-number-container">
+                  <i class="fa-regular fa-message"></i>
+                  <p>5</p>
+                </div>
+              </div>
+
+              <div class="comment-container">
+                <p>
+                  I noticed my invoice for March shows duplicate charges for the
+                  premium plan. Could someone please review this
+                </p>
+              </div>
+
+              <div class="tags-conatiner">
+                <div class="high-container"><p>High</p></div>
+                <div class="inprogress-container"><p>In progress</p></div>
+                <div class="issuetag-container"><p>Billing</p></div>
+                <div class="issuetag-container"><p>Premium</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-and-priority-container">
+          <div class="color-inticator-container"></div>
+
+          <div class="task-and-avatar-container">
+            <div class="avatar-container"><p>ER</p></div>
+
+            <div class="main-task-container">
+              <div class="title-text-and-message-container">
+                <div class="title-text-container">
+                  <p>Feature request: Dark mode support</p>
+                  <div class="name-and-time-container">
+                    <div class="icon-and-name-container">
+                      <i class="fa-regular fa-user"></i>
+                      <p>Emily Rodriguez</p>
+                    </div>
+
+                    <div class="icon-and-time-container">
+                      <i class="fa-regular fa-clock"></i>
+                      <p>3hrs ago</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="message-icon-and-number-container">
+                  <i class="fa-regular fa-message"></i>
+                  <p>7</p>
+                </div>
+              </div>
+
+              <div class="comment-container">
+                <p>
+                  Would love to see a dark mode option in the settings. Working
+                  late nights and the bright interface is straining my eyes.
+                </p>
+              </div>
+
+              <div class="tags-conatiner">
+                <div class="medium-container"><p>Medium</p></div>
+                <div class="open-container"><p>Open</p></div>
+                <div class="issuetag-container"><p>Feature request</p></div>
+                <div class="issuetag-container"><p>UI</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="task-and-priority-container">
+          <div class="color-inticator-container"></div>
+
+          <div class="task-and-avatar-container">
+            <div class="avatar-container"><p>SJ</p></div>
+
+            <div class="main-task-container">
+              <div class="title-text-and-message-container">
+                <div class="title-text-container">
+                  <p>Export functionality not working</p>
+                  <div class="name-and-time-container">
+                    <div class="icon-and-name-container">
+                      <i class="fa-regular fa-user"></i>
+                      <p>David Park</p>
+                    </div>
+
+                    <div class="icon-and-time-container">
+                      <i class="fa-regular fa-clock"></i>
+                      <p>4hrs ago</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="message-icon-and-number-container">
+                  <i class="fa-regular fa-message"></i>
+                  <p>5</p>
+                </div>
+              </div>
+
+              <div class="comment-container">
+                <p>
+                  When I try to export my data to CSV, the download starts but
+                  the file is corrupted and won't open in Excel.
+                </p>
+              </div>
+
+              <div class="tags-conatiner">
+                <div class="high-container"><p>High</p></div>
+                <div class="open-container"><p>Open</p></div>
+                <div class="issuetag-container"><p>Export</p></div>
+                <div class="issuetag-container"><p>Data</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
